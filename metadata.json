@@ -1,0 +1,6 @@
+{
+  "name": "AI Product Documentary Director",
+  "description": "Gen-Lock Continuity Engine for 4-beat narrative product documentaries with AI storyboard generation, Thai voiceover script syncing, and continuity matrix.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
